@@ -1,0 +1,79 @@
+abc
+1
+xyz
+2026001
+Ana Beatriz Souza
+Engenharia de Software
+8,5
+9
+7,5
+Aluna destaque em lógica
+1
+2026001
+1
+2026002
+
+Bruno Lima
+Engenharia de Software
+11
+-2
+abc
+3
+4
+5
+
+1
+2026003
+Carla Menezes
+Sistemas de Informação
+6
+7
+5
+Precisa de reforço
+1
+2026004
+Diego Rocha
+Engenharia de Software
+2
+3
+1
+Faltou a duas avaliações
+1
+2026005
+Eva Santos
+Ciência da Computação
+10
+9,5
+10
+
+1
+2026006
+Fernanda Alves
+Engenharia de Software
+3
+2
+4
+Vai refazer a disciplina
+2
+3
+2026003
+4
+san
+5
+2026002
+3
+7
+8
+6,5
+6
+2026004
+s
+7
+3
+11
+2026005
+9
+10
+8
+2026003
+0
